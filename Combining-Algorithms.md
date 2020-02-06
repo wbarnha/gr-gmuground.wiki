@@ -21,6 +21,7 @@ It should be noted that SNR Estimation is not an exact science; SNR is usually a
 The process for this is quite straightforward: The channel with the higher SNR is the channel the receiver processes symbols from. The other channel is ignored.
 
 # Simulations
+TBD
 
 ## 2 dB 
 
