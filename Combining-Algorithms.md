@@ -1,5 +1,8 @@
 Included in this repository are two blocks: Maximal Combining and Selective Combining.
 
+# Algorithms
+
+## Maximal
 
 We use a special algorithm from a Master's thesis by Jonathan Mitchell to combine signals received by a vertically polarized antenna and a horizontally polarized antenna so that we can maximize our system’s capabilities of receiving telemetry. To achieve our desired results, we receive signals in two channels; each channel is dedicated to receiving a signal from an antenna of a specific polarization. To effectively combine these signals, we need to know each polarization’s received signal to noise ratio (SNR). We can use these SNRs to determine which polarization is more effective at a given moment and focus mainly on the signal from the respective channel. We compare the SNRs of both channels and characterize the comparison as “weight” to indicate that a stronger preference is made for a channel with a higher SNR. The weight of each channel is characterized as follows:
 
@@ -12,6 +15,10 @@ The necessity for comparing SNRs using weight stems from the issue of applying t
 ![f3]
 
 It should be noted that SNR Estimation is not an exact science; SNR is usually a value that is assumed in order to characterize a system’s performance. GNU Radio has four native methods of estimating SNR: Simple, Skewness, 2nd and 4th Moment (M2M4), and Signal-to-Variation Ratio (SVR). A major issue is that these estimators are designed to work with PSK signals, whereas we are working with FSK signals. Other people claim that these estimators can work with FSK signals; we are not willing to make that claim until we have characterized the improvement Bit Error Rate (BER) with our simulations. Another issue with the pre-existing estimators is that their accuracies decline when the signal strength is below a certain threshold. For example, the Simple algorithm requires SNR of 7 dB to be accurate, while the Skewness, M2M4, and SVR require a gain of at least 5 dB, 1 dB, and 0 dB, respectively, to report reasonably accurate SNRs.
+
+## Selective
+
+The process for this is quite straightforward: The channel with the higher SNR is the channel the receiver processes symbols from. The other channel is ignored.
 
 ## 2 dB 
 
