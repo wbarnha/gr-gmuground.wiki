@@ -2,6 +2,7 @@ Included in this repository are two blocks: Maximal Combining and Selective Comb
 
 |2 dB				                                  |
 |Offset Angle	|BER			                          |
+|---    | ---           | ---           |  ---   |      ---       |
 |	|Horizontal	|Vertical	|Maximal |	|Selective|
 |0	|5.89E-03	|2.28E-02	|1.29E-02|	|5.91E-03 |
 |9	|6.13E-03	|2.22E-02	|1.29E-02|	|6.14E-03 |
