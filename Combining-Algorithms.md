@@ -78,6 +78,6 @@ The process for this is quite straightforward: The channel with the higher SNR i
 
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=W_{Horizontal}=\sqrt{\frac{SNR_{Horizontal}}{SNR_{Horizontal}+SNR_{Vertical}}}
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=W_{Vertical}=\sqrt{1-\frac{SNR_{Horizontal}}{SNR_{Horizontal}+SNR_{Vertical}}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=W_{Horizontal}=\sqrt{\frac{SNR_{Horizontal}}{SNR_{Horizontal}-(-SNR_{Vertical})}}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=W_{Vertical}=\sqrt{1-\frac{SNR_{Horizontal}}{SNR_{Horizontal}-(-SNR_{Vertical})}}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=S(t)_{Max}=s(t)_{Horizontal}W_{Horizontal}-(-s(t)_{Vertical}W_{Vertical})
