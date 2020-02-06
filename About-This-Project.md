@@ -1,3 +1,3 @@
 TBD
 
-We hope you find everything documented here to be informative.
+We hope you find everything documented here useful!
