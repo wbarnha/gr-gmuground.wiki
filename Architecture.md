@@ -17,7 +17,7 @@ TBD
 | Nominal Gain                           | 17 dB               |
 | Measured Gain                          | 21 dB               |
 | Noise Figure                           | <0.5 dB             |
-| Frequency                              | 144MHz-148MHz       |
+| Frequency                              | 144 - 148MHz       |
 | P1dB                                   | +19 dBm output      |
 | Input VSWR                             | >6 dB               |
 | Output VSWR                            | >10 dB (DC - 3 GHz) |
