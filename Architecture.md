@@ -3,7 +3,7 @@ TBD
 
 # Hardware Selection
 ## Antenna
-| Model: 2M4 Yagi Antenna  |             |
+| Model   | 2M4 Yagi Antenna            |
 |--------------------------|-------------|
 | Nominal Isotropic Gain   | 9.6 dBi     |
 | Front to Back Gain Ratio | 20 dB       |
@@ -12,7 +12,7 @@ TBD
 | Input Connector          | N Female    |
 | Maximum VSWR             | 1.5:1       |
 ## Low Noise Amplifier (LNA)
-| Model: Dem L144LNA |                     |
+| Model | Dem L144LNA                    |
 |----------------------------------------|---------------------|
 | Nominal Gain                           | 17 dB               |
 | Measured Gain                          | 21 dB               |
