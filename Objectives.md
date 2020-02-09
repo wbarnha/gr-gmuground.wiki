@@ -1,7 +1,7 @@
 # Requirements
 
 ##	Mission Requirements
-The system shall be able to receive and decode AX.25 telemetry packets from amateur satellites.
+The system shall be able to receive and decode AX.25 (and other available protocols) telemetry packets from amateur satellites.
 
 ##	Operational Requirements
 ### Input/Output Requirements
