@@ -15,7 +15,7 @@ TBD
 | Low Noise Amplifier. Model Dem L144LNA |                     |
 |----------------------------------------|---------------------|
 | Nominal Gain                           | 17 dB               |
-| Measured Gain                          | 20 dB               |
+| Measured Gain                          | 21 dB               |
 | Noise Figure                           | <0.5 dB             |
 | Frequency                              | 144MHz-148MHz       |
 | P1dB                                   | +19 dBm output      |
