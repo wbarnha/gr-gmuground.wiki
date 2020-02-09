@@ -1,4 +1,5 @@
-TBD
+# Software Limitations
+We're somewhat limited on how much we can achieve, given a small team. We're also at the mercy of unknown bugs, and because we have so many dependencies, we are in an uncomfortable position.
 
 # Known Bugs
 
