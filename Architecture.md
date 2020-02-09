@@ -2,7 +2,29 @@
 TBD
 
 # Hardware Selection
-TBD
+## Antenna
+| Yagi Antenna. Model 2M4  |             |
+|--------------------------|-------------|
+| Nominal Isotropic Gain   | 9.6 dBi     |
+| Front to Back Gain Ratio | 20 dB       |
+| Optimal Frequency Range  | 144-148 MHz |
+| Feed Type                | T-match     |
+| Input Connector          | N Female    |
+| Maximum VSWR             | 1.5:1       |
+## Low Noise Amplifier (LNA)
+| Low Noise Amplifier. Model Dem L144LNA |                     |
+|----------------------------------------|---------------------|
+| Nominal Gain                           | 17 dB               |
+| Measured Gain                          | 20 dB               |
+| Noise Figure                           | <0.5 dB             |
+| Frequency                              | 144MHz-148MHz       |
+| P1dB                                   | +19 dBm output      |
+| Input VSWR                             | >6 dB               |
+| Output VSWR                            | >10 dB (DC - 3 GHz) |
+| Voltage                                | +7 - +22 VDC        |
+| Nominal Current Drain                  | 100mA               |
+| Measured Current Drain                 | 100mA               |
+| Connectors                             | N-type              |
 
 # Link Budget Analysis
 TBD
