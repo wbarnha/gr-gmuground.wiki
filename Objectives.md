@@ -12,7 +12,7 @@ The system shall be able to receive and decode AX.25 telemetry packets from amat
 
 ###	Interface Requirements
 - [ ]	The software should produce a waterfall display on a GUI.
-- [X]	There should be a GUI displaying the contents to a user containing the decoded information from an AX.25 signal.
+- [X]	There should be an interface displaying the contents to a user containing the decoded information from an AX.25 signal.
 - [X]	The system shall be accessible to a user operating the program with the option to focus on a particular satellite.
 
 ### Functional Requirements
