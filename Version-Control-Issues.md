@@ -38,3 +38,7 @@ Reed Solomon Decoding
 Osmocom Sources
    - 
    The current branch of `gr-osmosdr` provided by Osmocom does not build with GNU Radio 3.8.x. However, [this repository](https://github.com/igorauad/gr-osmosdr) does.
+
+GQRX
+   -
+   The natively available package for GQRX is configured for GNU Radio 3.7.11. Additionally, the package for `libbladerf2` is not normally available via `apt`. The package can be installed [here](https://packages.debian.org/sid/amd64/libbladerf2/download).
