@@ -34,3 +34,7 @@ Credit for this solution goes to ghostop14 from posting [here](https://www.gitme
 Reed Solomon Decoding
    -
    For whatever reason, GNU Radio 3.7.11 can process a signal from AO-73 for recovering telemetry (using gr-satellites) fine, but versions 3.7.15 and 3.8.0 fail.
+
+Osmocom Sources
+   - 
+   The current branch of `gr-osmosdr` provided by Osmocom does not build with GNU Radio 3.8.x. However, [this repository](https://github.com/igorauad/gr-osmosdr) does.
