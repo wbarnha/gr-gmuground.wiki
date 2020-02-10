@@ -20,3 +20,5 @@ The system shall be able to receive and decode AX.25 (and other available protoc
 - [X]	The system will utilize Doppler correction to receive messages.
 - [ ]	The system should indicate if the receiver can receive a strong signal from a satellite but cannot decode a message.
 - [ ]   The software should be designed so that it can interface with multiple amateur satellites.
+- [ ]   The software should automatically save received data and append new information onto the preexisting file.
+- [ ]   The software should automatically save received IQ samples.
