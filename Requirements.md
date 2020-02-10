@@ -13,6 +13,7 @@ The system shall be able to receive and decode AX.25 (and other available protoc
 - [X]	There should be an interface displaying the contents to a user containing the decoded information from an AX.25 signal.
 - [X]	The system shall be accessible to a user operating the program with the option to focus on a particular satellite.
 - [ ]   The system should have some means of displaying received data in real time.
+- [ ]   The system should be able to switch focus on satellites in real time.
 
 ## Functional Requirements
 - [X]	The system shall be designed to receive satellite signals from the Very High Frequency (VHF) band (145.8-146 MHz).
