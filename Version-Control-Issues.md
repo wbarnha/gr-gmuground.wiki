@@ -31,6 +31,10 @@ newmod_path = /usr/local/share/gnuradio/modtool/templates/gr-newmod
 ```
 Credit for this solution goes to ghostop14 from posting [here](https://www.gitmemory.com/issue/gnuradio/gnuradio/2812/538791925).
 
+LimeSDR Support
+   -
+   Support for `gr-limesdr` is fantastic on GNU Radio 3.7.x. However, in the recent release for 3.8.0, support has been spotty. We have been successful with our installation using the guide [here](https://gnuradio.blogspot.com/2020/01/limesdr-is-working-with-gnuradio-38.html).
+
 Reed Solomon Decoding
    -
    For whatever reason, GNU Radio 3.7.11 can process a signal from AO-73 for recovering telemetry (using gr-satellites) fine, but versions 3.7.15 and 3.8.0 fail.
