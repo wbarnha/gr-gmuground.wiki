@@ -3,7 +3,7 @@ We're somewhat limited on how much we can achieve, given a small team. We're als
 
 # Known Bugs
 
-So far, we have found some interesting bugs from our experience with GNU Radio. We are making sure this is an error on our end, otherwise we will file the bugs with the respective repositories.
+So far, we have found some interesting bugs from our experience with GNU Radio. We are making sure this is an error on our end, otherwise we will file the bugs with the respective repositories. However, GNU Radio 3.7.x runs on the now-depreciated Python 2, so we our limited in improving support.
 
 Upgrading from GNU Radio 3.7.x to 3.8.x
    - 
