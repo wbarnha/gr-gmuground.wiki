@@ -37,7 +37,7 @@ LimeSDR Support
 
 Reed Solomon Decoding
    -
-   For whatever reason, GNU Radio 3.7.11 can process a signal from AO-73 for recovering telemetry (using gr-satellites) fine, but versions 3.7.15 and 3.8.0 fail.
+   For whatever reason, GNU Radio 3.7.11 using `gr-satellites` can process a signal from AO-73 for recovering telemetry (using gr-satellites) fine, but versions 3.7.15 and 3.8.0 fail. However, the implementation of the refactored code appears to fix this issue for GNU Radio 3.8.0.
 
 Osmocom Sources
    - 
