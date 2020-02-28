@@ -17,7 +17,7 @@ Make sure you run `sudo ldconfig` afterwards. This will allow you to run `gnurad
 export PYTHONPATH=/usr/local/lib/python3/dist-packages:usr/local/lib/python2.7/site-packages:$PYTHONPATH
 export LD_LIBRARY_PATH=/user/local/lib:$LD_LIBRARY_PATH
 ```
-Run `sudo ldconfig` one more time and you should have no issues.
+Run `sudo ldconfig` one more time and you should have no issues. If there are still issues, try restarting your computer.
 
 2. If you are trying to use `gr_modtool newmod`, you will most likely need to update your `.gnuradio/config.conf` file, since it's outdated. You'll see a section that says
 ```
