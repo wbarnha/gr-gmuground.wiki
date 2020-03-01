@@ -37,7 +37,7 @@ Reed Solomon Decoding
 
 Osmocom Sources
    - 
-   The current branch of `gr-osmosdr` provided by Osmocom does not build with GNU Radio 3.8.x. However, [this repository](https://github.com/igorauad/gr-osmosdr) does.
+   The current branch of `gr-osmosdr` provided by Osmocom now builds with 3.8, which can be found [here](https://github.com/osmocom/gr-osmosdr). Previously, we were not able to get compatibility.
 
 GQRX
    -
