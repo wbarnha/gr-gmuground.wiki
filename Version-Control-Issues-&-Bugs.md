@@ -42,3 +42,7 @@ Osmocom Sources
 GQRX
    -
    The natively available package for GQRX is configured for GNU Radio 3.7.11. Additionally, the package for `libbladerf2` is not normally available via `apt`. The package can be installed [here](https://packages.debian.org/sid/amd64/libbladerf2/download).
+
+Fosphor
+   -
+   Installing Intel OpenCL and Pocl will cause your graphics processing on Linux to be incompatible with gr-fosphor. It is recommended to uninstall pocl using `purge` to avoid any issues.
