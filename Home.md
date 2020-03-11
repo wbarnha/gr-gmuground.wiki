@@ -1,1 +1,1 @@
-TBD
+This project is dedicated to the Satellite Communications Club of George Mason University. The purpose of this project is to create an alternative to conventional SDR programs on Linux for receiving data (i.e. GQRX, SDRAngel), so that users can have more options for creating their own UI when creating novel signal processing techniques.
