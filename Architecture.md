@@ -12,7 +12,7 @@ TBD
 | Input Connector          | N Female    |
 | Maximum VSWR             | 1.5:1       |
 ## Low Noise Amplifier (LNA)
-| Model | Dem L144LNA                    |
+| Model | Downeast Microwave L144LNA                    |
 |----------------------------------------|---------------------|
 | Nominal Gain                           | 17 dB               |
 | Measured Gain                          | 21 dB               |
